@@ -1,0 +1,24 @@
+{
+  "scene_key": "scene_06",
+  "total_duration": 30.5,
+  "cues": [
+    {
+      "cue_id": "S6_01",
+      "start": 0.2,
+      "duration": 8.0853,
+      "end": 8.2853
+    },
+    {
+      "cue_id": "S6_02",
+      "start": 8.6,
+      "duration": 12.6507,
+      "end": 21.2507
+    },
+    {
+      "cue_id": "S6_03",
+      "start": 21.6667,
+      "duration": 6.1867,
+      "end": 27.8534
+    }
+  ]
+}

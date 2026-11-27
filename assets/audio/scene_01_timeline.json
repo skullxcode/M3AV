@@ -1,0 +1,30 @@
+{
+  "scene_key": "scene_01",
+  "total_duration": 31.3333,
+  "cues": [
+    {
+      "cue_id": "S1_01",
+      "start": 0.7,
+      "duration": 6.8587,
+      "end": 7.5587
+    },
+    {
+      "cue_id": "S1_02",
+      "start": 7.9333,
+      "duration": 5.568,
+      "end": 13.5013
+    },
+    {
+      "cue_id": "S1_03",
+      "start": 13.8333,
+      "duration": 7.9573,
+      "end": 21.7906
+    },
+    {
+      "cue_id": "S1_04",
+      "start": 22.3,
+      "duration": 7.9573,
+      "end": 30.2573
+    }
+  ]
+}

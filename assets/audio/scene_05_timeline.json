@@ -1,0 +1,48 @@
+{
+  "scene_key": "scene_05",
+  "total_duration": 83.4333,
+  "cues": [
+    {
+      "cue_id": "S5_01",
+      "start": 0.1333,
+      "duration": 9.9307,
+      "end": 10.064
+    },
+    {
+      "cue_id": "S5_02",
+      "start": 10.3667,
+      "duration": 11.968,
+      "end": 22.3347
+    },
+    {
+      "cue_id": "S5_03",
+      "start": 22.6667,
+      "duration": 13.0667,
+      "end": 35.7334
+    },
+    {
+      "cue_id": "S5_04",
+      "start": 36.1667,
+      "duration": 13.472,
+      "end": 49.6387
+    },
+    {
+      "cue_id": "S5_05",
+      "start": 49.9667,
+      "duration": 8.3627,
+      "end": 58.3294
+    },
+    {
+      "cue_id": "S5_06",
+      "start": 58.6333,
+      "duration": 11.0827,
+      "end": 69.716
+    },
+    {
+      "cue_id": "S5_07",
+      "start": 70.1333,
+      "duration": 12.2453,
+      "end": 82.3786
+    }
+  ]
+}

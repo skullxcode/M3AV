@@ -1,0 +1,281 @@
+{
+  "model": "F5TTS_v1_Base",
+  "ref_audio": "/Users/ujjwaljain/Maths/M3AV/assets/audio/ref_8s.wav",
+  "speed": 1.0,
+  "total_speech_duration": 350.807,
+  "cues": {
+    "S1_01": {
+      "id": "S1_01",
+      "scene": "Scene 1 \u2014 Hook / Context (`0:00.00` \u2013 `0:31.97`, duration `31.97 s`)",
+      "text": "Imagine standing on a curved three-dimensional landscape above a flat coordinate grid of x and y.",
+      "file": "assets/audio/cues/S1_01.wav",
+      "duration": 6.8587
+    },
+    "S1_02": {
+      "id": "S1_02",
+      "scene": "Scene 1 \u2014 Hook / Context (`0:00.00` \u2013 `0:31.97`, duration `31.97 s`)",
+      "text": "You can step in many directions, aiming to gain height as quickly as possible.",
+      "file": "assets/audio/cues/S1_02.wav",
+      "duration": 5.568
+    },
+    "S1_03": {
+      "id": "S1_03",
+      "scene": "Scene 1 \u2014 Hook / Context (`0:00.00` \u2013 `0:31.97`, duration `31.97 s`)",
+      "text": "Direction A climbs east. Direction B climbs north steeper. Direction C, angled between them, climbs faster still.",
+      "file": "assets/audio/cues/S1_03.wav",
+      "duration": 7.9573
+    },
+    "S1_04": {
+      "id": "S1_04",
+      "scene": "Scene 1 \u2014 Hook / Context (`0:00.00` \u2013 `0:31.97`, duration `31.97 s`)",
+      "text": "Which direction climbs fastest without testing every path? Multivariable calculus gives the answer: the gradient.",
+      "file": "assets/audio/cues/S1_04.wav",
+      "duration": 7.9573
+    },
+    "S2_01": {
+      "id": "S2_01",
+      "scene": "Scene 2 \u2014 Concept Introduction: From Two Inputs to a Surface (`0:31.97` \u2013 `1:20.23`, duration `48.27 s`)",
+      "text": "We begin with a multivariable function: a rule taking multiple inputs to produce one output.",
+      "file": "assets/audio/cues/S2_01.wav",
+      "duration": 6.528
+    },
+    "S2_02": {
+      "id": "S2_02",
+      "scene": "Scene 2 \u2014 Concept Introduction: From Two Inputs to a Surface (`0:31.97` \u2013 `1:20.23`, duration `48.27 s`)",
+      "text": "Two inputs, x and y, form an ordered pair in parentheses, locating a point on the flat coordinate plane.",
+      "file": "assets/audio/cues/S2_02.wav",
+      "duration": 7.3387
+    },
+    "S2_03": {
+      "id": "S2_03",
+      "scene": "Scene 2 \u2014 Concept Introduction: From Two Inputs to a Surface (`0:31.97` \u2013 `1:20.23`, duration `48.27 s`)",
+      "text": "It outputs a single number, a scalar, plotted vertically on the z axis as height, z equals f of x comma y.",
+      "file": "assets/audio/cues/S2_03.wav",
+      "duration": 7.4773
+    },
+    "S2_04": {
+      "id": "S2_04",
+      "scene": "Scene 2 \u2014 Concept Introduction: From Two Inputs to a Surface (`0:34.00` \u2013 `1:25.27`, duration `51.27 s`)",
+      "text": "Our example is f of x comma y equals x squared plus two y squared, a bowl-shaped surface called an elliptic paraboloid.",
+      "file": "assets/audio/cues/S2_04.wav",
+      "duration": 8.3627
+    },
+    "S2_05": {
+      "id": "S2_05",
+      "scene": "Scene 2 \u2014 Concept Introduction: From Two Inputs to a Surface (`0:31.97` \u2013 `1:20.23`, duration `48.27 s`)",
+      "text": "Its domain of valid inputs is all real pairs, R two. Its range of outputs is zero and above.",
+      "file": "assets/audio/cues/S2_05.wav",
+      "duration": 6.528
+    },
+    "S2_06": {
+      "id": "S2_06",
+      "scene": "Scene 2 \u2014 Concept Introduction: From Two Inputs to a Surface (`0:31.97` \u2013 `1:20.23`, duration `48.27 s`)",
+      "text": "At input one comma one, f equals one plus two, which is three. So the surface point above it is one comma one comma three.",
+      "file": "assets/audio/cues/S2_06.wav",
+      "duration": 8.5653
+    },
+    "S3_01": {
+      "id": "S3_01",
+      "scene": "Scene 3 \u2014 Visual Intuition: Partial Derivatives & the Gradient (`1:20.23` \u2013 `2:32.17`, duration `71.93 s`)",
+      "text": "To find the instantaneous rate of change right at one point, not over a long walk, we vary one input at a time.",
+      "file": "assets/audio/cues/S3_01.wav",
+      "duration": 7.8187
+    },
+    "S3_02": {
+      "id": "S3_02",
+      "scene": "Scene 3 \u2014 Visual Intuition: Partial Derivatives & the Gradient (`1:20.23` \u2013 `2:32.17`, duration `71.93 s`)",
+      "text": "First, hold y constant at one, keeping y fixed while x varies. This slice cuts a cross-section, f of x comma one equals x squared plus two.",
+      "file": "assets/audio/cues/S3_02.wav",
+      "duration": 9.728
+    },
+    "S3_03": {
+      "id": "S3_03",
+      "scene": "Scene 3 \u2014 Visual Intuition: Partial Derivatives & the Gradient (`1:20.23` \u2013 `2:32.17`, duration `71.93 s`)",
+      "text": "Its tangent line gives the local slope at one comma one comma three. Its derivative, two x, is the partial derivative with respect to x, equaling two.",
+      "file": "assets/audio/cues/S3_03.wav",
+      "duration": 10.4747
+    },
+    "S3_04": {
+      "id": "S3_04",
+      "scene": "Scene 3 \u2014 Visual Intuition: Partial Derivatives & the Gradient (`1:20.23` \u2013 `2:32.17`, duration `71.93 s`)",
+      "text": "Next, hold x constant at one while y varies. That slice gives one plus two y squared, whose partial derivative with respect to y is four y, equaling four.",
+      "file": "assets/audio/cues/S3_04.wav",
+      "duration": 10.7413
+    },
+    "S3_05": {
+      "id": "S3_05",
+      "scene": "Scene 3 \u2014 Visual Intuition: Partial Derivatives & the Gradient (`1:20.23` \u2013 `2:32.17`, duration `71.93 s`)",
+      "text": "We pack both rates into a vector: an object with size and direction, built from coordinate entries called components.",
+      "file": "assets/audio/cues/S3_05.wav",
+      "duration": 8.153
+    },
+    "S3_06": {
+      "id": "S3_06",
+      "scene": "Scene 3 \u2014 Visual Intuition: Partial Derivatives & the Gradient (`1:20.23` \u2013 `2:32.17`, duration `71.93 s`)",
+      "text": "Placing both partial derivatives into an ordered pair defines the gradient: two x comma four y, or two comma four at one comma one.",
+      "file": "assets/audio/cues/S3_06.wav",
+      "duration": 9.184
+    },
+    "S3_07": {
+      "id": "S3_07",
+      "scene": "Scene 3 \u2014 Visual Intuition: Partial Derivatives & the Gradient (`1:20.23` \u2013 `2:32.17`, duration `71.93 s`)",
+      "text": "Crucially, the gradient lives flat in the two-dimensional x, y input plane, not pointing vertically as a surface normal. Stepping that way lifts us steeply uphill.",
+      "file": "assets/audio/cues/S3_07.wav",
+      "duration": 11.36
+    },
+    "S4_01": {
+      "id": "S4_01",
+      "scene": "Scene 4 \u2014 Worked Example: Directional Derivative & Proof of Steepest Increase (`2:32.17` \u2013 `4:18.20`, duration `106.03 s`)",
+      "text": "Why does two comma four give steepest ascent? Stand at one comma one in the flat plane and test any direction.",
+      "file": "assets/audio/cues/S4_01.wav",
+      "duration": 7.7547
+    },
+    "S4_02": {
+      "id": "S4_02",
+      "scene": "Scene 4 \u2014 Worked Example: Directional Derivative & Proof of Steepest Increase (`2:32.17` \u2013 `4:18.20`, duration `106.03 s`)",
+      "text": "A vector's length is its magnitude, shown with vertical bars. To compare pure directions fairly, we use a unit vector u of length one.",
+      "file": "assets/audio/cues/S4_02.wav",
+      "duration": 9.3867
+    },
+    "S4_03": {
+      "id": "S4_03",
+      "scene": "Scene 4 \u2014 Worked Example: Directional Derivative & Proof of Steepest Increase (`2:40.30` \u2013 `4:30.67`, duration `110.37 s`)",
+      "text": "At angle theta from the positive x-axis, cosine theta and sine theta give its components: u equals cosine theta comma sine theta.",
+      "file": "assets/audio/cues/S4_03.wav",
+      "duration": 9.0453
+    },
+    "S4_04": {
+      "id": "S4_04",
+      "scene": "Scene 4 \u2014 Worked Example: Directional Derivative & Proof of Steepest Increase (`2:32.17` \u2013 `4:18.20`, duration `106.03 s`)",
+      "text": "A tiny step along u gives an instantaneous height rate called the directional derivative, written D sub u of f.",
+      "file": "assets/audio/cues/S4_04.wav",
+      "duration": 7.7983
+    },
+    "S4_05": {
+      "id": "S4_05",
+      "scene": "Scene 4 \u2014 Worked Example: Directional Derivative & Proof of Steepest Increase (`2:29.87` \u2013 `4:14.10`, duration `104.23 s`)",
+      "text": "Zoom in closely and a smooth surface flattens into a tangent plane, so the rate combines x and y slopes via the dot product: multiply matching components and add into one scalar.",
+      "file": "assets/audio/cues/S4_05.wav",
+      "duration": 12.384
+    },
+    "S4_06": {
+      "id": "S4_06",
+      "scene": "Scene 4 \u2014 Worked Example: Directional Derivative & Proof of Steepest Increase (`2:32.17` \u2013 `4:18.20`, duration `106.03 s`)",
+      "text": "For example, east along one comma zero gives two times one plus four times zero, equaling two.",
+      "file": "assets/audio/cues/S4_06.wav",
+      "duration": 6.656
+    },
+    "S4_07": {
+      "id": "S4_07",
+      "scene": "Scene 4 \u2014 Worked Example: Directional Derivative & Proof of Steepest Increase (`2:32.17` \u2013 `4:18.20`, duration `106.03 s`)",
+      "text": "Geometrically, the dot product also equals the vector lengths multiplied by cosine phi, where phi is the angle between them.",
+      "file": "assets/audio/cues/S4_07.wav",
+      "duration": 8.704
+    },
+    "S4_08": {
+      "id": "S4_08",
+      "scene": "Scene 4 \u2014 Worked Example: Directional Derivative & Proof of Steepest Increase (`2:32.17` \u2013 `4:18.20`, duration `106.03 s`)",
+      "text": "Since u has length one, this simplifies to: directional derivative equals the gradient magnitude times cosine phi.",
+      "file": "assets/audio/cues/S4_08.wav",
+      "duration": 8.0213
+    },
+    "S4_09": {
+      "id": "S4_09",
+      "scene": "Scene 4 \u2014 Worked Example: Directional Derivative & Proof of Steepest Increase (`2:32.17` \u2013 `4:18.20`, duration `106.03 s`)",
+      "text": "Keep the gradient fixed and rotate u around one comma one. Cosine phi can never exceed one.",
+      "file": "assets/audio/cues/S4_09.wav",
+      "duration": 6.4533
+    },
+    "S4_10": {
+      "id": "S4_10",
+      "scene": "Scene 4 \u2014 Worked Example: Directional Derivative & Proof of Steepest Increase (`2:32.17` \u2013 `4:18.20`, duration `106.03 s`)",
+      "text": "At phi equals zero degrees, u aligns with the gradient, cosine is one, giving the maximum rate and steepest increase.",
+      "file": "assets/audio/cues/S4_10.wav",
+      "duration": 8.2165
+    },
+    "S4_11": {
+      "id": "S4_11",
+      "scene": "Scene 4 \u2014 Worked Example: Directional Derivative & Proof of Steepest Increase (`2:32.17` \u2013 `4:18.20`, duration `106.03 s`)",
+      "text": "At ninety degrees, cosine is zero, meaning zero instantaneous change. At one hundred eighty degrees, cosine is minus one, steepest decrease.",
+      "file": "assets/audio/cues/S4_11.wav",
+      "duration": 9.7643
+    },
+    "S4_12": {
+      "id": "S4_12",
+      "scene": "Scene 4 \u2014 Worked Example: Directional Derivative & Proof of Steepest Increase (`2:32.17` \u2013 `4:18.20`, duration `106.03 s`)",
+      "text": "To get a unit steepest direction, we normalize the gradient: divide by its magnitude, keeping direction while making length one.",
+      "file": "assets/audio/cues/S4_12.wav",
+      "duration": 8.9707
+    },
+    "S5_01": {
+      "id": "S5_01",
+      "scene": "Scene 5 \u2014 Interpretation: Numerical Result, Contours, and Zero-Gradient Caveat (`4:18.20` \u2013 `5:38.70`, duration `80.50 s`)",
+      "text": "Now finish the numbers at one comma one. Gradient two comma four has magnitude root twenty, or two root five, about four point four seven two.",
+      "file": "assets/audio/cues/S5_01.wav",
+      "duration": 9.9307
+    },
+    "S5_02": {
+      "id": "S5_02",
+      "scene": "Scene 5 \u2014 Interpretation: Numerical Result, Contours, and Zero-Gradient Caveat (`4:18.20` \u2013 `5:38.70`, duration `80.50 s`)",
+      "text": "Dividing by two root five gives the unit steepest direction: one over root five comma two over root five, about zero point four four seven comma zero point eight nine four.",
+      "file": "assets/audio/cues/S5_02.wav",
+      "duration": 11.968
+    },
+    "S5_03": {
+      "id": "S5_03",
+      "scene": "Scene 5 \u2014 Interpretation: Numerical Result, Contours, and Zero-Gradient Caveat (`4:18.20` \u2013 `5:38.70`, duration `80.50 s`)",
+      "text": "Comparing instantaneous rates per unit plane distance: east gives two, north gives four, opposite gives minus four point four seven two, and the gradient wins at four point four seven two.",
+      "file": "assets/audio/cues/S5_03.wav",
+      "duration": 13.0667
+    },
+    "S5_04": {
+      "id": "S5_04",
+      "scene": "Scene 5 \u2014 Interpretation: Numerical Result, Contours, and Zero-Gradient Caveat (`4:14.10` \u2013 `5:35.00`, duration `80.90 s`)",
+      "text": "Horizontal slices through our three-dimensional bowl drop onto the flat plane as ovals called ellipses. Height stays constant along each contour, and c equals three passes through one comma one.",
+      "file": "assets/audio/cues/S5_04.wav",
+      "duration": 13.472
+    },
+    "S5_05": {
+      "id": "S5_05",
+      "scene": "Scene 5 \u2014 Interpretation: Numerical Result, Contours, and Zero-Gradient Caveat (`4:18.20` \u2013 `5:38.70`, duration `80.50 s`)",
+      "text": "Along this contour, height never changes, so its tangent direction two comma minus one has directional derivative zero.",
+      "file": "assets/audio/cues/S5_05.wav",
+      "duration": 8.3627
+    },
+    "S5_06": {
+      "id": "S5_06",
+      "scene": "Scene 5 \u2014 Interpretation: Numerical Result, Contours, and Zero-Gradient Caveat (`4:18.20` \u2013 `5:38.70`, duration `80.50 s`)",
+      "text": "Check the dot product: two comma four dot two comma minus one equals four minus four, or zero. Zero dot product means perpendicular, meeting at ninety degrees.",
+      "file": "assets/audio/cues/S5_06.wav",
+      "duration": 11.0827
+    },
+    "S5_07": {
+      "id": "S5_07",
+      "scene": "Scene 5 \u2014 Interpretation: Numerical Result, Contours, and Zero-Gradient Caveat (`4:14.10` \u2013 `5:35.00`, duration `80.90 s`)",
+      "text": "One caveat at the origin: gradient zero comma zero is a critical point with no direction. Here it is a global minimum, though zero gradient can also mark a maximum or a saddle.",
+      "file": "assets/audio/cues/S5_07.wav",
+      "duration": 12.2453
+    },
+    "S6_01": {
+      "id": "S6_01",
+      "scene": "Scene 6 \u2014 Summary & Credits (`5:38.70` \u2013 `6:11.73`, duration `33.03 s`)",
+      "text": "Across the whole surface, two x comma four y defines a vector field, assigning an input-plane arrow to every point.",
+      "file": "assets/audio/cues/S6_01.wav",
+      "duration": 8.0853
+    },
+    "S6_02": {
+      "id": "S6_02",
+      "scene": "Scene 6 \u2014 Summary & Credits (`5:38.70` \u2013 `6:11.73`, duration `33.03 s`)",
+      "text": "In summary: the gradient packs partial derivatives into a vector; when nonzero, it points toward steepest increase, perpendicular to contours; and its magnitude is that maximum rate.",
+      "file": "assets/audio/cues/S6_02.wav",
+      "duration": 12.6507
+    },
+    "S6_03": {
+      "id": "S6_03",
+      "scene": "Scene 6 \u2014 Summary & Credits (`5:38.70` \u2013 `6:11.73`, duration `33.03 s`)",
+      "text": "Together, these ideas turn any smooth surface into a clear compass for steepest ascent.",
+      "file": "assets/audio/cues/S6_03.wav",
+      "duration": 6.1867
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "scene_key": "scene_04",
+  "total_duration": 107.8,
+  "cues": [
+    {
+      "cue_id": "S4_01",
+      "start": 0.1333,
+      "duration": 7.7547,
+      "end": 7.888
+    },
+    {
+      "cue_id": "S4_02",
+      "start": 8.1667,
+      "duration": 9.3867,
+      "end": 17.5534
+    },
+    {
+      "cue_id": "S4_03",
+      "start": 17.8333,
+      "duration": 9.0453,
+      "end": 26.8786
+    },
+    {
+      "cue_id": "S4_04",
+      "start": 27.2,
+      "duration": 7.7983,
+      "end": 34.9983
+    },
+    {
+      "cue_id": "S4_05",
+      "start": 35.2667,
+      "duration": 12.384,
+      "end": 47.6507
+    },
+    {
+      "cue_id": "S4_06",
+      "start": 47.9333,
+      "duration": 6.656,
+      "end": 54.5893
+    },
+    {
+      "cue_id": "S4_07",
+      "start": 54.9,
+      "duration": 8.704,
+      "end": 63.604
+    },
+    {
+      "cue_id": "S4_08",
+      "start": 63.9333,
+      "duration": 8.0213,
+      "end": 71.9546
+    },
+    {
+      "cue_id": "S4_09",
+      "start": 72.3333,
+      "duration": 6.4533,
+      "end": 78.7866
+    },
+    {
+      "cue_id": "S4_10",
+      "start": 79.0667,
+      "duration": 8.2165,
+      "end": 87.2832
+    },
+    {
+      "cue_id": "S4_11",
+      "start": 87.7,
+      "duration": 9.7643,
+      "end": 97.4643
+    },
+    {
+      "cue_id": "S4_12",
+      "start": 97.8667,
+      "duration": 8.9707,
+      "end": 106.8374
+    }
+  ]
+}

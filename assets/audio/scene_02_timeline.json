@@ -1,0 +1,42 @@
+{
+  "scene_key": "scene_02",
+  "total_duration": 48.0,
+  "cues": [
+    {
+      "cue_id": "S2_01",
+      "start": 0.2,
+      "duration": 6.528,
+      "end": 6.728
+    },
+    {
+      "cue_id": "S2_02",
+      "start": 7.0,
+      "duration": 7.3387,
+      "end": 14.3387
+    },
+    {
+      "cue_id": "S2_03",
+      "start": 14.6667,
+      "duration": 7.4773,
+      "end": 22.144
+    },
+    {
+      "cue_id": "S2_04",
+      "start": 22.4667,
+      "duration": 8.3627,
+      "end": 30.8294
+    },
+    {
+      "cue_id": "S2_05",
+      "start": 31.2333,
+      "duration": 6.528,
+      "end": 37.7613
+    },
+    {
+      "cue_id": "S2_06",
+      "start": 38.1333,
+      "duration": 8.5653,
+      "end": 46.6986
+    }
+  ]
+}

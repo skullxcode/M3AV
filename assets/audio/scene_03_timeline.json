@@ -1,0 +1,48 @@
+{
+  "scene_key": "scene_03",
+  "total_duration": 70.8,
+  "cues": [
+    {
+      "cue_id": "S3_01",
+      "start": 0.1333,
+      "duration": 7.8187,
+      "end": 7.952
+    },
+    {
+      "cue_id": "S3_02",
+      "start": 8.2667,
+      "duration": 9.728,
+      "end": 17.9947
+    },
+    {
+      "cue_id": "S3_03",
+      "start": 18.3,
+      "duration": 10.4747,
+      "end": 28.7747
+    },
+    {
+      "cue_id": "S3_04",
+      "start": 29.2,
+      "duration": 10.7413,
+      "end": 39.9413
+    },
+    {
+      "cue_id": "S3_05",
+      "start": 40.3667,
+      "duration": 8.153,
+      "end": 48.5197
+    },
+    {
+      "cue_id": "S3_06",
+      "start": 48.8333,
+      "duration": 9.184,
+      "end": 58.0173
+    },
+    {
+      "cue_id": "S3_07",
+      "start": 58.4,
+      "duration": 11.36,
+      "end": 69.76
+    }
+  ]
+}

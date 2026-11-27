@@ -1,0 +1,304 @@
+1
+00:00:00,700 --> 00:00:07,508
+Imagine standing on a curved three-dimensional
+landscape above a flat coordinate grid of x
+and y.
+
+2
+00:00:07,933 --> 00:00:13,451
+You can step in many directions, aiming to
+gain height as quickly as possible.
+
+3
+00:00:13,833 --> 00:00:15,503
+Direction A climbs east.
+
+4
+00:00:15,553 --> 00:00:17,869
+Direction B climbs north steeper.
+
+5
+00:00:17,919 --> 00:00:21,740
+Direction C, angled between them, climbs
+faster still.
+
+6
+00:00:22,300 --> 00:00:26,370
+Which direction climbs fastest without testing
+every path?
+
+7
+00:00:26,420 --> 00:00:30,207
+Multivariable calculus gives the answer: the
+gradient.
+
+8
+00:00:31,533 --> 00:00:38,011
+We begin with a multivariable function: a rule
+taking multiple inputs to produce one output.
+
+9
+00:00:38,333 --> 00:00:45,622
+Two inputs, x and y, form an ordered pair in
+parentheses, locating a point on the flat
+coordinate plane.
+
+10
+00:00:46,000 --> 00:00:53,427
+It outputs a single number, a scalar, plotted
+vertically on the z axis as height, z equals f
+of x comma y.
+
+11
+00:00:53,800 --> 00:01:02,112
+Our example is f of x comma y equals x squared
+plus two y squared, a bowl-shaped surface
+called an elliptic paraboloid.
+
+12
+00:01:02,566 --> 00:01:06,246
+Its domain of valid inputs is all real pairs,
+R two.
+
+13
+00:01:06,296 --> 00:01:09,044
+Its range of outputs is zero and above.
+
+14
+00:01:09,466 --> 00:01:13,805
+At input one comma one, f equals one plus two,
+which is three.
+
+15
+00:01:13,855 --> 00:01:17,981
+So the surface point above it is one comma one
+comma three.
+
+16
+00:01:19,466 --> 00:01:27,235
+To find the instantaneous rate of change right
+at one point, not over a long walk, we vary
+one input at a time.
+
+17
+00:01:27,600 --> 00:01:31,920
+First, hold y constant at one, keeping y fixed
+while x varies.
+
+18
+00:01:31,970 --> 00:01:37,278
+This slice cuts a cross-section, f of x comma
+one equals x squared plus two.
+
+19
+00:01:37,633 --> 00:01:42,363
+Its tangent line gives the local slope at one
+comma one comma three.
+
+20
+00:01:42,413 --> 00:01:48,058
+Its derivative, two x, is the partial
+derivative with respect to x, equaling two.
+
+21
+00:01:48,533 --> 00:01:51,572
+Next, hold x constant at one while y varies.
+
+22
+00:01:51,622 --> 00:01:59,224
+That slice gives one plus two y squared, whose
+partial derivative with respect to y is four
+y, equaling four.
+
+23
+00:01:59,700 --> 00:02:07,802
+We pack both rates into a vector: an object
+with size and direction, built from coordinate
+entries called components.
+
+24
+00:02:08,166 --> 00:02:17,300
+Placing both partial derivatives into an
+ordered pair defines the gradient: two x comma
+four y, or two comma four at one comma one.
+
+25
+00:02:17,733 --> 00:02:26,098
+Crucially, the gradient lives flat in the
+two-dimensional x, y input plane, not pointing
+vertically as a surface normal.
+
+26
+00:02:26,148 --> 00:02:29,043
+Stepping that way lifts us steeply uphill.
+
+27
+00:02:30,266 --> 00:02:33,418
+Why does two comma four give steepest ascent?
+
+28
+00:02:33,468 --> 00:02:37,971
+Stand at one comma one in the flat plane and
+test any direction.
+
+29
+00:02:38,300 --> 00:02:42,555
+A vector's length is its magnitude, shown with
+vertical bars.
+
+30
+00:02:42,605 --> 00:02:47,636
+To compare pure directions fairly, we use a
+unit vector u of length one.
+
+31
+00:02:47,966 --> 00:02:56,961
+At angle theta from the positive x-axis,
+cosine theta and sine theta give its
+components: u equals cosine theta comma sine
+theta.
+
+32
+00:02:57,333 --> 00:03:05,081
+A tiny step along u gives an instantaneous
+height rate called the directional derivative,
+written D sub u of f.
+
+33
+00:03:05,400 --> 00:03:17,734
+Zoom in closely and a smooth surface flattens
+into a tangent plane, so the rate combines x
+and y slopes via the dot product: multiply
+matching components and add into one scalar.
+
+34
+00:03:18,066 --> 00:03:24,672
+For example, east along one comma zero gives
+two times one plus four times zero, equaling
+two.
+
+35
+00:03:25,033 --> 00:03:33,687
+Geometrically, the dot product also equals the
+vector lengths multiplied by cosine phi, where
+phi is the angle between them.
+
+36
+00:03:34,066 --> 00:03:42,037
+Since u has length one, this simplifies to:
+directional derivative equals the gradient
+magnitude times cosine phi.
+
+37
+00:03:42,466 --> 00:03:46,575
+Keep the gradient fixed and rotate u around
+one comma one.
+
+38
+00:03:46,625 --> 00:03:48,869
+Cosine phi can never exceed one.
+
+39
+00:03:49,200 --> 00:03:57,366
+At phi equals zero degrees, u aligns with the
+gradient, cosine is one, giving the maximum
+rate and steepest increase.
+
+40
+00:03:57,833 --> 00:04:02,630
+At ninety degrees, cosine is zero, meaning
+zero instantaneous change.
+
+41
+00:04:02,680 --> 00:04:07,547
+At one hundred eighty degrees, cosine is minus
+one, steepest decrease.
+
+42
+00:04:08,000 --> 00:04:16,920
+To get a unit steepest direction, we normalize
+the gradient: divide by its magnitude, keeping
+direction while making length one.
+
+43
+00:04:18,066 --> 00:04:20,833
+Now finish the numbers at one comma one.
+
+44
+00:04:20,883 --> 00:04:27,947
+Gradient two comma four has magnitude root
+twenty, or two root five, about four point
+four seven two.
+
+45
+00:04:28,300 --> 00:04:40,218
+Dividing by two root five gives the unit
+steepest direction: one over root five comma
+two over root five, about zero point four four
+seven comma zero point eight nine four.
+
+46
+00:04:40,600 --> 00:04:53,616
+Comparing instantaneous rates per unit plane
+distance: east gives two, north gives four,
+opposite gives minus four point four seven
+two, and the gradient wins at four point four
+seven two.
+
+47
+00:04:54,100 --> 00:05:01,239
+Horizontal slices through our
+three-dimensional bowl drop onto the flat
+plane as ovals called ellipses.
+
+48
+00:05:01,289 --> 00:05:07,522
+Height stays constant along each contour, and
+c equals three passes through one comma one.
+
+49
+00:05:07,900 --> 00:05:16,212
+Along this contour, height never changes, so
+its tangent direction two comma minus one has
+directional derivative zero.
+
+50
+00:05:16,566 --> 00:05:23,110
+Check the dot product: two comma four dot two
+comma minus one equals four minus four, or
+zero.
+
+51
+00:05:23,160 --> 00:05:27,599
+Zero dot product means perpendicular, meeting
+at ninety degrees.
+
+52
+00:05:28,066 --> 00:05:34,244
+One caveat at the origin: gradient zero comma
+zero is a critical point with no direction.
+
+53
+00:05:34,294 --> 00:05:40,261
+Here it is a global minimum, though zero
+gradient can also mark a maximum or a saddle.
+
+54
+00:05:41,566 --> 00:05:49,601
+Across the whole surface, two x comma four y
+defines a vector field, assigning an
+input-plane arrow to every point.
+
+55
+00:05:49,966 --> 00:06:02,567
+In summary: the gradient packs partial
+derivatives into a vector; when nonzero, it
+points toward steepest increase, perpendicular
+to contours; and its magnitude is that maximum
+rate.
+
+56
+00:06:03,033 --> 00:06:09,170
+Together, these ideas turn any smooth surface
+into a clear compass for steepest ascent.
+

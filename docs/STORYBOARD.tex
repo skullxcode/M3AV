@@ -1,0 +1,107 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.66in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\definecolor{navy}{HTML}{07111F}
+\definecolor{accent}{HTML}{1D4E89}
+\definecolor{gold}{HTML}{B37400}
+
+\hypersetup{colorlinks=true, linkcolor=accent, urlcolor=accent}
+\setlength{\parskip}{2pt}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries Storyboard: The Gradient Vector}\\[4pt]
+{\normalsize Canonical Example: $f(x, y) = x^2 + 2y^2$ \quad|\quad Course: Linear Algebra and Calculus (M3)}\\[3pt]
+{\small Student: \textbf{Ujjwal Jain} \quad|\quad Enrollment ID: \textbf{E25B070819} \quad|\quad Batch: \textbf{Neumann --- Architecture}}\\[3pt]
+{\footnotesize Final Video: \texttt{output/gradient\_animation\_final.mp4} \quad|\quad $1920\times 1080$ (16:9), 30\,fps \quad|\quad Runtime: \textbf{6:11.90} (371.90\,s)}
+\end{center}
+
+\vspace{2pt}
+{\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrr}
+\toprule
+\textbf{Scene} & \textbf{Title} & \textbf{Window} & \textbf{Duration} \\
+\midrule
+1 & Hook / Context & 0:00.00 -- 0:31.33 & 31.33\,s \\
+2 & Concept Introduction: From Two Inputs to a Surface & 0:31.33 -- 1:19.33 & 48.00\,s \\
+3 & Visual Intuition: Partial Derivatives \& the Gradient & 1:19.33 -- 2:30.13 & 70.80\,s \\
+4 & Directional Derivative, Projection \& Proof & 2:30.13 -- 4:17.93 & 107.80\,s \\
+5 & Interpretation: Numerical Result, Contours, Caveat & 4:17.93 -- 5:41.37 & 83.43\,s \\
+6 & Summary \& Credits & 5:41.37 -- 6:11.87 & 30.50\,s \\
+\bottomrule
+\end{tabular*}
+}
+
+\section{Scene 1 --- Hook / Context (0:00.00 -- 0:31.33)}
+\begin{itemize}\setlength{\itemsep}{1.5pt}
+\item \textbf{Learning Objective:} Motivate steepest-ascent optimization geometrically before introducing multivariable calculus notation.
+\item \textbf{Camera / Framing:} Oblique 3D camera ($\phi = 62^\circ, \theta = -60^\circ$) with continuous ambient orbit ($0.065\,\text{rad/s}$), settling at $\phi = 62^\circ, \theta = -32^\circ$ over $[-1.75, 1.75]^2$ unclipped inside $[-2, 2]$ numbered axes.
+\item \textbf{Visual Description:} Deep-navy canvas reveals a coordinate grid with subtle ticks (\texttt{-1, 1, 2}) and grows the landscape bowl. Coral/mint floor projection guides mark $(1,1)$ beneath glowing $(1,1,3)$ (\texttt{YOU ARE HERE | Input (1, 1) | Height 3}). Three equal-step ($0.62$) paths lift onto the surface with floating labels and computed vertical climb gains (\texttt{+1.62}, \texttt{+3.25}, \texttt{+3.46 MAX}), then fade behind the central prompt: \emph{``Which direction makes you climb as quickly as possible?''} / \emph{``Answer in multivariable calculus: The Gradient.''}
+\item \textbf{On-Screen Expressions:} \texttt{YOU ARE HERE}, \texttt{Input (1, 1) | Height 3}, path climb legend (\texttt{+1.62}, \texttt{+3.25}, \texttt{+3.46 MAX}).
+\item \textbf{Concepts Introduced:} Coordinate grid, height, local direction comparison, motivation for the gradient.
+\item \textbf{Narration:} ``Imagine standing on a curved three-dimensional landscape above a flat coordinate grid of x and y. You can step in many directions, aiming to gain height as quickly as possible. Direction A climbs east. Direction B climbs north steeper. Direction C, angled between them, climbs faster still. Which direction climbs fastest without testing every path? Multivariable calculus gives the answer: the gradient.''
+\item \textbf{Transition:} Fades smoothly out into the top-down coordinate plane in Scene 2.
+\end{itemize}
+
+\section{Scene 2 --- Concept Introduction: From Two Inputs to a Surface (0:31.33 -- 1:19.33)}
+\begin{itemize}\setlength{\itemsep}{1.5pt}
+\item \textbf{Learning Objective:} Define multivariable function, ordered pair, scalar output, height, elliptic paraboloid, domain, range, and distinguish $(1,1)$ from $(1,1,3)$.
+\item \textbf{Camera / Framing:} Top-down ($\phi = 0^\circ, \theta = -90^\circ$) on numbered $x, y$ axes; tilts smoothly to $\phi = 62^\circ, \theta = -44^\circ \to -36^\circ$, then settles cleanly at $\theta = -42^\circ$ for seamless Scene 3 continuation.
+\item \textbf{Visual Description:} Movable cyan point slides $(0.8, 0.6) \to (-1.0, 0.8) \to (1,1)$ with live coral/mint coordinate guide legs and \texttt{Input: (x, y)} readout. After tilting to 3D with halo-stroked ticks (\texttt{-1, 1, 2} and \texttt{2, 4, 6, 8}), a gold height stem grows dynamically from $0$ to $3$, the paraboloid rises over $[-1.75, 1.75]^2$, \emph{Domain \& Range} ($\mathbb{R}^2$, $z \ge 0$ with minimum highlight ring at $(0,0,0)$) appear, and a bordered evaluation card contrasts \texttt{Input: (1, 1)}, \texttt{Height: 3}, and \texttt{Surface point: (1, 1, 3)}.
+\item \textbf{On-Screen Expressions:} $(x,y)\longmapsto \text{one output } z=f(x,y)$, $f(x,y) = x^2 + 2y^2$, $(x,y) \in \mathbb{R}^2$, $z \ge 0$, $f(1,1) = 1^2 + 2(1)^2 = 3$.
+\item \textbf{Concepts Introduced:} Multivariable function, input, ordered pair, coordinate plane, scalar, output, height, graph/surface, elliptic paraboloid, domain, range.
+\item \textbf{Narration:} ``We begin with a multivariable function: a rule taking multiple inputs to produce one output. Two inputs, x and y, form an ordered pair in parentheses, locating a point on the flat coordinate plane. It outputs a single number, a scalar, plotted vertically on the z axis as height, z equals f of x comma y. Our example is f of x comma y equals x squared plus two y squared, a bowl-shaped surface called an elliptic paraboloid. Its domain of valid inputs is all real pairs, R two. Its range of outputs is zero and above. At input one comma one, f equals one plus two, which is three. So the surface point above it is one comma one comma three.''
+\item \textbf{Transition:} Seamless 3D continuity hold (fades HUD cards cleanly, locking axes, bowl, and $(1,1,3)$ directly into Scene 3 Frame 0).
+\end{itemize}
+
+\section{Scene 3 --- Visual Intuition: Partial Derivatives \& the Gradient (1:19.33 -- 2:30.13)}
+\begin{itemize}\setlength{\itemsep}{1.5pt}
+\item \textbf{Learning Objective:} Derive partial derivatives from cross-sections, merge rates into $\nabla f(x,y)=(2x,4y)$, and separate the 2D input-plane gradient from a 3D normal.
+\item \textbf{Camera / Framing:} Opens seamlessly at $\phi = 62^\circ, \theta = -42^\circ$ and dynamically pans across the bowl ($\theta = -42^\circ \to -68^\circ \to -18^\circ \to -42^\circ$) so each cross-section slope reads clearly side-on.
+\item \textbf{Visual Description:} Pulses $(1,1,3)$ as HUD enters. Coral slice $y=1$ ($\theta=-68^\circ$) reveals $f(x,1)=x^2+2$ with tangent and 3D rise/run triangle deriving $f_x(1,1)=2$ with an emphasis pulse; mint slice $x=1$ ($\theta=-18^\circ$) exposes steeper $f(1,y)=1+2y^2$ with its steeper slope-$4$ triangle deriving $f_y(1,1)=4$. Returning to $\theta=-42^\circ$, \texttt{ReplacementTransform} merges $f_x$ and $f_y$ into $\nabla f(1,1)=(2,4)$, paired with a 1:1 \emph{Top-Down xy-Input Plane} inset (\texttt{+2}, \texttt{+4} legs), $z=0$ gradient arrow, animated climbing surface bead, and 2D-plane callout.
+\item \textbf{On-Screen Expressions:} $f(x,1)=x^2+2$, $f_x(x,y)=2x$, $f_x(1,1)=2$; $f(1,y)=1+2y^2$, $f_y(x,y)=4y$, $f_y(1,1)=4$; $\nabla f(x,y)=(f_x,f_y)=(2x,4y)$, $\nabla f(1,1)=(2,4)$.
+\item \textbf{Concepts Introduced:} Instantaneous rate, cross-section/slice, held constant, tangent line, slope, derivative, partial derivative, vector, component, gradient.
+\item \textbf{Narration:} ``To find the instantaneous rate of change right at one point, not over a long walk, we vary one input at a time. First, hold y constant at one, keeping y fixed while x varies. This slice cuts a cross-section, f of x comma one equals x squared plus two. Its tangent line gives the local slope at one comma one comma three. Its derivative, two x, is the partial derivative with respect to x, equaling two. Next, hold x constant at one while y varies. That slice gives one plus two y squared, whose partial derivative with respect to y is four y, equaling four. We pack both rates into a vector: an object with size and direction, built from coordinate entries called components. Placing both partial derivatives into an ordered pair defines the gradient: two x comma four y, or two comma four at one comma one. Crucially, the gradient lives flat in the two-dimensional x, y input plane, not pointing vertically as a surface normal. Stepping that way lifts us steeply uphill.''
+\item \textbf{Transition:} Fades smoothly out into the 2D top-down proof in Scene 4.
+\end{itemize}
+
+\section{Scene 4 --- Directional Derivative, Projection \& Proof (2:30.13 -- 4:17.93)}
+\begin{itemize}\setlength{\itemsep}{1.5pt}
+\item \textbf{Learning Objective:} Define magnitude, unit vector, directional derivative, tangent-plane linearization, algebraic/geometric dot product, and prove steepest increase via $D_{\mathbf{u}} f = |\nabla f|\cos\phi$.
+\item \textbf{Camera / Framing:} 2D 1:1 coordinate plane on left; live readout, live surface-profile slice, and uncluttered derivations on right.
+\item \textbf{Visual Description:} Shows $P(1,1)$, $\nabla f(1,1)=(2,4)$, unit circle $|\mathbf{u}|=1$, and rotating $\mathbf{u}=(\cos\theta,\sin\theta)$. Develops $D_{\mathbf{u}} f = \nabla f\cdot\mathbf{u}$, connects glowing coral/mint unit legs via tangent-plane linearization ($dz \approx f_x\,dx + f_y\,dy \implies \frac{dz}{ds} = f_x\cos\theta + f_y\sin\theta$) to the component dot product and East rate $(2,4)\cdot(1,0)=2$, then introduces $\mathbf{a}\cdot\mathbf{b}=|\mathbf{a}||\mathbf{b}|\cos\phi \implies D_{\mathbf{u}} f=|\nabla f|\cos\phi$. As $\mathbf{u}$ rotates continuously through $\phi=0^\circ$, $90^\circ$, $180^\circ$, a live perpendicular projection shadow bar updates along $\nabla f$ on the left while a live parabolic profile $g(s)$ (\texttt{MathTex} title, compact arrowheads, gold tick \texttt{3}) tilts its tangent from max uphill (\texttt{+4.47}) to flat (\texttt{0.00}) to steep downhill (\texttt{-4.47}). Live panels clear cleanly before showing boxed $\max_{|\mathbf{u}|=1} D_{\mathbf{u}} f=|\nabla f|$ and $\mathbf{u}_{\max}=\nabla f/|\nabla f|$.
+\item \textbf{On-Screen Expressions:} $|\mathbf{u}|=1$, $\mathbf{u}=(\cos\theta,\sin\theta)$, $D_{\mathbf{u}} f=\nabla f\cdot\mathbf{u}$, $dz \approx f_x\,dx + f_y\,dy$, $\frac{dz}{ds} = f_x\cos\theta + f_y\sin\theta$, $(2,4)\cdot(1,0)=2$, $\mathbf{a}\cdot\mathbf{b}=|\mathbf{a}||\mathbf{b}|\cos\phi$, $D_{\mathbf{u}} f=|\nabla f|\cos\phi$, $-1\le\cos\phi\le 1$, $\max_{|\mathbf{u}|=1} D_{\mathbf{u}} f=|\nabla f|$, $\mathbf{u}_{\max}=\frac{\nabla f}{|\nabla f|}$.
+\item \textbf{Concepts Introduced:} Magnitude/norm, unit vector, directional derivative, tangent-plane linearization, dot product, orthogonal projection, angle ($\phi$), ascent/descent, normalize.
+\item \textbf{Narration:} ``Why does two comma four give steepest ascent? Stand at one comma one in the flat plane and test any direction. A vector's length is its magnitude, shown with vertical bars. To compare pure directions fairly, we use a unit vector u of length one. At angle theta from the positive x-axis, cosine theta and sine theta give its components: u equals cosine theta comma sine theta. A tiny step along u gives an instantaneous height rate called the directional derivative, written D sub u of f. Zoom in closely and a smooth surface flattens into a tangent plane, so the rate combines x and y slopes via the dot product: multiply matching components and add into one scalar. For example, east along one comma zero gives two times one plus four times zero, equaling two. Geometrically, the dot product also equals the vector lengths multiplied by cosine phi, where phi is the angle between them. Since u has length one, this simplifies to: directional derivative equals the gradient magnitude times cosine phi. Keep the gradient fixed and rotate u around one comma one. Cosine phi can never exceed one. At phi equals zero degrees, u aligns with the gradient, cosine is one, giving the maximum rate and steepest increase. At ninety degrees, cosine is zero, meaning zero instantaneous change. At one hundred eighty degrees, cosine is minus one, steepest decrease. To get a unit steepest direction, we normalize the gradient: divide by its magnitude, keeping direction while making length one.''
+\item \textbf{Transition:} Seamless 2D continuity hold (fades right card and overlays while keeping the left coordinate plane, $P(1,1)$, and $\nabla f(1,1)=(2,4)$ locked directly into Scene 5 Frame 0).
+\end{itemize}
+
+\section{Scene 5 --- Interpretation: Numerical Result, Contours, Caveat (4:17.93 -- 5:41.37)}
+\begin{itemize}\setlength{\itemsep}{1.5pt}
+\item \textbf{Learning Objective:} Evaluate $|\nabla f(1,1)|$ and $\mathbf{u}_{\max}$, compare candidate rates, bridge 3D horizontal slicing to 2D ellipses, prove contour orthogonality, and explain the origin caveat.
+\item \textbf{Camera / Framing:} Fixed-in-frame 2D top-down plane (\texttt{S5\_01}--\texttt{S5\_03}, \texttt{S5\_05}--\texttt{S5\_07}) paired with an oblique 3D bowl ($\phi=62^\circ, \theta=-44^\circ$) during \texttt{S5\_04}'s horizontal slice drop.
+\item \textbf{Visual Description:} Part A continues seamlessly on Scene 4's plane with dashed \texttt{2} and \texttt{4} triangle legs evaluating $|\nabla f(1,1)|=2\sqrt{5}\approx 4.472$ and $\mathbf{u}_{\max}\approx(0.447,0.894)$ (marked with white tip dot), progressively filling the 3-column rate comparison table (\texttt{2.000}, \texttt{4.000}, \texttt{-4.472}, \texttt{+4.472 MAX}). Part B slices an elliptic-trimmed 3D bowl horizontally with a glowing $z=3$ plane and drops horizontal rings ($c=1,2,3,5,8$) vertically onto $z=0$, resolves into the 2D ellipse map with pill labels and gliding dot along $c=3$ into $(1,1)$, contrasts subtle dashed \texttt{radial (1,1) $\neq \nabla f$}, and verifies $(2,4)\cdot(2,-1)=0$ with right-angle square. Part C finishes cleanly at $(0,0)$ with inward vectors and visual \emph{Min / Max / 2D Crossed Saddle} sketches warning that $\nabla f=(0,0)$ can mark a min, max, or saddle.
+\item \textbf{On-Screen Expressions:} $|\nabla f(1,1)|=\sqrt{20}=2\sqrt{5}\approx 4.472$, $\mathbf{u}_{\max}=(\frac{1}{\sqrt{5}},\frac{2}{\sqrt{5}})\approx(0.447,0.894)$, $x^2+2y^2=c$, $\mathbf{v}=(2,-1)$, $(2,4)\cdot(2,-1)=4-4=0$, $\nabla f(0,0)=(0,0)$.
+\item \textbf{Concepts Introduced:} Level curve/contour, horizontal slice drop, ellipse, non-radial gradient, tangent direction, perpendicular/orthogonal, critical point, global minimum, zero-gradient caveat.
+\item \textbf{Narration:} ``Now finish the numbers at one comma one. Gradient two comma four has magnitude root twenty, or two root five, about four point four seven two. Dividing by two root five gives the unit steepest direction: one over root five comma two over root five, about zero point four four seven comma zero point eight nine four. Comparing instantaneous rates per unit plane distance: east gives two, north gives four, opposite gives minus four point four seven two, and the gradient wins at four point four seven two. Horizontal slices through our three-dimensional bowl drop onto the flat plane as ovals called ellipses. Height stays constant along each contour, and c equals three passes through one comma one. Along this contour, height never changes, so its tangent direction two comma minus one has directional derivative zero. Check the dot product: two comma four dot two comma minus one equals four minus four, or zero. Zero dot product means perpendicular, meeting at ninety degrees. One caveat at the origin: gradient zero comma zero is a critical point with no direction. Here it is a global minimum, though zero gradient can also mark a maximum or a saddle.''
+\item \textbf{Transition:} Fades smoothly out into the 3D synthesis and credits in Scene 6.
+\end{itemize}
+
+\section{Scene 6 --- Summary \& Credits (5:41.37 -- 6:11.87)}
+\begin{itemize}\setlength{\itemsep}{1.5pt}
+\item \textbf{Learning Objective:} Consolidate the vector-field view, three key properties of the gradient, and conclude with complete project credits.
+\item \textbf{Camera / Framing:} Oblique 3D camera ($\phi=62^\circ, \theta=-46^\circ \to -36^\circ$), fading completely out onto \texttt{\#07111F} before centered credits card.
+\item \textbf{Visual Description:} Displays the $[-1.75, 1.75]^2$ semi-transparent ($\text{opacity}=0.56$) surface with halo-stroked ticks, 10 bright $z=0$ gradient arrows, and 2D \emph{Contour Map + Vector Field} inset. Sequentially reveals and pulses highlights over the three takeaways, fades completely clear onto \texttt{\#07111F}, and shows the closing credits card (Course, Topic, Ujjwal Jain, E25B070819, Neumann --- Architecture, F5-TTS voice cloning, software/fonts, Music: None, AI disclosure).
+\item \textbf{On-Screen Expressions:} $\nabla f = (f_x, f_y)$, $|\nabla f|$, $\nabla f(x,y) = (2x, 4y)$.
+\item \textbf{Concepts Introduced:} Vector field, synthesis of partial derivatives, steepest ascent, contour perpendicularity, and magnitude.
+\item \textbf{Narration:} ``Across the whole surface, two x comma four y defines a vector field, assigning an input-plane arrow to every point. In summary: the gradient packs partial derivatives into a vector; when nonzero, it points toward steepest increase, perpendicular to contours; and its magnitude is that maximum rate. Together, these ideas turn any smooth surface into a clear compass for steepest ascent.''
+\item \textbf{Transition:} Clean fade out at 6:11.90.
+\end{itemize}
+
+\end{document}
